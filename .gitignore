@@ -4,3 +4,6 @@ dist
 *.js
 !*.config.js
 .DS_Store
+
+# Cloudflare local state
+.wrangler/
